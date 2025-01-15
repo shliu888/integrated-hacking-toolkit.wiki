@@ -4,7 +4,7 @@ Here is the roadmap of the project:
 
 2. Scanning and Reconnaissance section: integration with Nmap and OSINT tools like theHarvester and Maltego. Advanced scans for Nmap will be added in the future.
 
-3. Social Engineering: There is no better social engineering tool than TrustedSec's Social-Engineering Toolkit (SET). Therefore, this entire section will be devoted to smooth integration with SET. 
+3. Social Engineering: BeEF and Social-Engineering Toolkit
 
 4. Payload Generator section: integration with Metasploit to choose and use various payloads using a simpler interface through the toolkit. Possibility of Hyperion being added.
 
